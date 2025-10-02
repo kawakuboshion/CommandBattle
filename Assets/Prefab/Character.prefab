@@ -281,9 +281,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2964352124685321217}
-  - component: {fileID: 2633103540752634754}
+  - component: {fileID: 3692655642700928978}
   m_Layer: 5
-  m_Name: Player
+  m_Name: Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -313,7 +313,7 @@ RectTransform:
   m_AnchoredPosition: {x: -376, y: -348}
   m_SizeDelta: {x: 250, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2633103540752634754
+--- !u!114 &3692655642700928978
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -322,21 +322,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 5135150367849261717}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f44ee906ad09d744bb39b8c146669b8a, type: 3}
+  m_Script: {fileID: 11500000, guid: ce91243cfa9d53c4d9d46c28e022bd3d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _name: 
-  _hp: 0
-  _hpMax: 0
-  _power: 0
-  _statusTexts: {fileID: 0}
-  _sp: 0
-  _spMax: 0
-  _item: 0
-  _recoveryAmount: 0
-  _reflectionProbability: 0
-  _state: 0
-  _bounceTurn: 0
+  _nameText: {fileID: 4293426478228820196}
+  _hpText: {fileID: 1483724767757845891}
+  _spText: {fileID: 1090932418937103863}
+  _stateText: {fileID: 5247799663983510068}
 --- !u!1 &7048997957994788856
 GameObject:
   m_ObjectHideFlags: 0
