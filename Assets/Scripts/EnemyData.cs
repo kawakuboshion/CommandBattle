@@ -4,5 +4,5 @@ using System.Collections.Generic;
 [CreateAssetMenu(fileName = "EnemyData", menuName = "MyScriptable/Create EnemyData")]
 public class EnemyData : ScriptableObject
 {
-    public List<Enemy> _status = new();
+    public List<EnemyStatus> _status = new();
 }

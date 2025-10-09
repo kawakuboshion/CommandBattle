@@ -13,8 +13,23 @@ MonoBehaviour:
   m_Name: EnemyData
   m_EditorClassIdentifier: 
   _status:
-  - _name: Enemy1
-    _hp: 100
-    _maxHp: 100
-    _power: 10
-    _statusTexts: {fileID: 0}
+  - Name: Enemy1
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+  - Name: Enemy2
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+  - Name: Enemy3
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+  - Name: Enemy4
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}

@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class StatusTexts : MonoBehaviour
 {
-    [SerializeField] private TextMeshProUGUI _nameText;
-    [SerializeField] private TextMeshProUGUI _hpText;
-    [SerializeField] private TextMeshProUGUI _spText;
-    [SerializeField] private TextMeshProUGUI _stateText;
+    [SerializeField, Tooltip("名前用のText")] private TextMeshProUGUI _nameText;
+    [SerializeField, Tooltip("HP用のText")] private TextMeshProUGUI _hpText;
+    [SerializeField, Tooltip("SP用のText")] private TextMeshProUGUI _spText;
+    [SerializeField, Tooltip("状態用のText")] private TextMeshProUGUI _stateText;
 
     /// <summary>
     /// 名前をtextに代入する。

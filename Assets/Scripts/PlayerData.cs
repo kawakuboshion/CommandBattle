@@ -1,9 +1,8 @@
-using NUnit.Framework;
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
 
 [CreateAssetMenu(fileName = "PlayerData", menuName = "MyScriptable/Create PlayerData")]
 public class PlayerData : ScriptableObject
 {
-    public List<Player> _status = new();
+    public List<PlayerStatus> _status = new();
 }

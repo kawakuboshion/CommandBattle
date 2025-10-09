@@ -13,15 +13,47 @@ MonoBehaviour:
   m_Name: PlayerData
   m_EditorClassIdentifier: 
   _status:
-  - _name: player1
-    _hp: 100
-    _maxHp: 100
-    _power: 10
-    _statusTexts: {fileID: 0}
+  - Name: Player
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+    BounceNumberOfTimes: 0
     _sp: 10
     _maxSp: 10
-    _item: 3
-    _recoveryAmount: 30
-    _reflectionProbability: 80
+    _item: 5
+    _recoveryAmount: 80
     _state: 0
-    _bounceTurn: 0
+  - Name: Player
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+    BounceNumberOfTimes: 0
+    _sp: 10
+    _maxSp: 10
+    _item: 5
+    _recoveryAmount: 80
+    _state: 0
+  - Name: Player
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+    BounceNumberOfTimes: 0
+    _sp: 10
+    _maxSp: 10
+    _item: 5
+    _recoveryAmount: 80
+    _state: 0
+  - Name: Player
+    Hp: 100
+    MaxHp: 100
+    Power: 10
+    StatusTexts: {fileID: 0}
+    BounceNumberOfTimes: 0
+    _sp: 10
+    _maxSp: 10
+    _item: 5
+    _recoveryAmount: 80
+    _state: 0

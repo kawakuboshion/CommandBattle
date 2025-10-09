@@ -3,10 +3,10 @@ using UnityEngine;
 [System.Serializable]
 public class Status
 {
-    [SerializeField, Tooltip("名前")] public string _name;
-    [SerializeField, Tooltip("現在のHP")] public float _hp;
-    [SerializeField, Tooltip("HPの最大値")] public float _maxHp;
-    [SerializeField, Tooltip("攻撃力")] public float _power;
+    [SerializeField, Tooltip("名前")] public string Name;
+    [SerializeField, Tooltip("現在のHP")] public float Hp;
+    [SerializeField, Tooltip("HPの最大値")] public float MaxHp;
+    [SerializeField, Tooltip("攻撃力")] public float Power;
 
     public enum State
     {
@@ -14,8 +14,12 @@ public class Status
         Bounce
     }
 
+    /// <summary>
+    /// 死んでいるか確かめる
+    /// </summary>
+    /// <returns>死んでいるか</returns>
     public bool IsDead()
     {
-        return _hp <= 0;
+        return Hp <= 0;
     }
 }
